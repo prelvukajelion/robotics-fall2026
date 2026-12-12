@@ -1,0 +1,3 @@
+I found it interesting to work with scenarios involving places I use on a daily basis, like the library and skybridge. It made me think about how robots could actually be used around campus and some of the problems that might come up. These are things I normally wouldn't think about when walking through those areas.
+
+I also think it's important to consider the ethical side of computing, especially when working with systems that interact with people. In the skybridge scenario, getting the robot to complete its delivery was only part of the problem. We also had to consider the safety of the students around it. I think this is something worth keeping in mind when developing software in general, since getting something to work doesn't necessarily mean it's ready to be used.

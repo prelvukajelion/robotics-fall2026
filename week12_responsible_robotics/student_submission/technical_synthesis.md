@@ -1,0 +1,1 @@
+The tests show that the robot knows when to stop and when to move based on the information it's given. The bigger question is whether it can actually detect people on the skybridge. I would test it during a busy class change to see how well it handles people walking in different directions before trusting it with deliveries.
